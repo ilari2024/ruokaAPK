@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lataa Lohjan Kouluruoka -sovellus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        body {
+            background-color: #f0f4f8;
+            font-family: 'Inter', sans-serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+    <div class="max-w-md w-full">
+        <!-- Pääkortti -->
+        <div class="glass-card rounded-3xl shadow-2xl overflow-hidden animate-fade-in">
+            <!-- Yläosa -->
+            <div class="gradient-bg p-8 text-center text-white">
+                <div class="inline-block p-4 bg-white/20 rounded-2xl mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                    </svg>
+                </div>
+                <h1 class="text-2xl font-800 tracking-tight">Lohjan Kouluruoka</h1>
+                <p class="text-blue-100 mt-1 opacity-90">Versio 1.0 (Android APK)</p>
+            </div>
+
+            <!-- Sisältö -->
+            <div class="p-8">
+                <div class="space-y-6">
+                    <div>
+                        <h2 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-4">Asennusohjeet</h2>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-xs font-bold mt-0.5">1</span>
+                                <p class="ml-3 text-gray-600 text-sm">Lataa APK-tiedosto painamalla alla olevaa painiketta.</p>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-xs font-bold mt-0.5">2</span>
+                                <p class="ml-3 text-gray-600 text-sm">Avaa ladattu tiedosto ilmoituspalkista tai tiedostonhallinnasta.</p>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-xs font-bold mt-0.5">3</span>
+                                <p class="ml-3 text-gray-600 text-sm">Jos puhelimesi kysyy, salli asennus <strong>"tuntemattomista lähteistä"</strong>.</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Latauspainike -->
+                    <a href="https://github.com/ilari2024/shakki-app/actions/runs/21032997886/artifacts/5140718489" 
+                       class="block w-full py-4 px-6 bg-blue-600 hover:bg-blue-700 text-white text-center font-bold rounded-2xl transition-all shadow-lg shadow-blue-200 active:scale-95">
+                        Lataa APK (Android)
+                    </a>
+
+                    <div class="bg-blue-50 p-4 rounded-xl">
+                        <div class="flex">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <p class="text-xs text-blue-700 leading-relaxed">
+                                Sovellus vaatii Android-laitteen toimiakseen.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Alaviite -->
+        <p class="mt-8 text-center text-gray-400 text-xs">
+            &copy; 2026 Ruokalistasovellus | Lohjan Kouluruoka
+        </p>
+    </div>
+</body>
+</html>
